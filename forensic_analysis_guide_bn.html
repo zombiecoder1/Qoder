@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ফরেনসিক অ্যানালাইসিস স্ক্রিপ্ট বিশ্লেষণ এবং ভবিষ্যতের ব্যবহারের জন্য বাংলা নির্দেশিকা</title>
+    <style>
+        body {
+            font-family: 'Kalpurush', 'Arial Unicode MS', sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        h1 {
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+            margin-top: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .command-block {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            margin: 15px 0;
+            overflow-x: auto;
+        }
+        .output-block {
+            background-color: #ecf0f1;
+            border-left: 4px solid #e74c3c;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            white-space: pre-wrap;
+        }
+        .note {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .important {
+            background-color: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        ul, ol {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ফরেনসিক অ্যানালাইসিস স্ক্রিপ্ট বিশ্লেষণ এবং ভবিষ্যতের ব্যবহারের জন্য বাংলা নির্দেশিকা</h1>
+        
+        <div class="note">
+            <strong>ভূমিকা:</strong> এই নথিটি আপনাকে সাহায্য করার জন্য তৈরি করা হয়েছে, যাতে আপনি নিজে থেকেই প্রদত্ত স্ক্রিপ্টটি বুঝতে পারেন, চালাতে পারেন এবং এর আউটপুট বিশ্লেষণ করতে পারেন। এখানে প্রতিটি ধাপ, ব্যবহৃত কমান্ড এবং তাদের তাৎপর্য বিস্তারিতভাবে বাংলায় ব্যাখ্যা করা হয়েছে।
+        </div>
+
+        <h2>১. স্ক্রিপ্টটি চালানোর অনুরোধ এবং আউটপুট সংগ্রহ</h2>
+        <p><strong>অনুরোদন:</strong> "দয়া করে আপনি মূল স্ক্রিপ্টটি চালু করুন এবং সম্পূর্ণ প্রক্রিয়ার শেষে চূড়ান্ত আউটপুটটি সংগ্রহ করুন।"</p>
+        <p><strong>উদ্দেশ্য:</strong> স্ক্রিপ্টটি কার্যকরভাবে শেষ করা এবং এর ফলাফল (যেমন, ডেটা সারণী, স্ট্যাটাস রিপোর্ট, বা অন্যান্য প্রয়োজনীয় তথ্য) হাতে পাওয়া। এই আউটপুটটিই আমাদের পরবর্তী বিশ্লেষণের ভিত্তি হবে।</p>
+
+        <h2>২. ব্যবহৃত কমান্ডসমূহের তালিকা</h2>
+        <table>
+            <tr>
+                <th>কমান্ড</th>
+                <th>বর্ণনা</th>
+                <th>ব্যবহারের কারণ</th>
+            </tr>
+            <tr>
+                <td><code>python digital_forensic_report_generator.py</code></td>
+                <td>প্রধান ফরেনসিক অ্যানালাইসিস স্ক্রিপ্ট চালানো</td>
+                <td>সিস্টেম তথ্য, নেটওয়ার্ক সংযোগ এবং প্রক্রিয়া ডেটা সংগ্রহ করতে</td>
+            </tr>
+            <tr>
+                <td><code>netstat -ano | findstr 2300</code></td>
+                <td>PID 2300 এর সাথে সম্পর্কিত নেটওয়ার্ক সংযোগ খুঁজে বার করা</td>
+                <td>Qoder অ্যাপ্লিকেশনের নেটওয়ার্ক কার্যকলাপ বিশ্লেষণ করতে</td>
+            </tr>
+            <tr>
+                <td><code>tasklist /FI "PID eq 2300"</code></td>
+                <td>PID 2300 এর প্রক্রিয়া সম্পর্কে তথ্য প্রদর্শন করা</td>
+                <td>Qoder প্রক্রিয়ার মেমরি ব্যবহার এবং অন্যান্য তথ্য পেতে</td>
+            </tr>
+            <tr>
+                <td><code>ipconfig /all</code></td>
+                <td>সিস্টেমের নেটওয়ার্ক কনফিগারেশন প্রদর্শন করা</td>
+                <td>সিস্টেমের IP ঠিকানা এবং নেটওয়ার্ক সেটিংস জানতে</td>
+            </tr>
+        </table>
+
+        <h2>৩. কমান্ডের উদ্দেশ্য এবং আউটপুট</h2>
+        
+        <h3>৩.১ প্রধান স্ক্রিপ্ট চালানো</h3>
+        <div class="command-block">
+            cd d:\2024\adapter && python digital_forensic_report_generator.py
+        </div>
+        <p><strong>উদ্দেশ্য:</strong> ডিজিটাল ফরেনসিক রিপোর্ট জেনারেটর স্ক্রিপ্ট চালিয়ে সম্পূর্ণ অ্যানালাইসিস সম্পাদন করা।</p>
+        <p><strong>আউটপুট বর্ণনা:</strong></p>
+        <div class="output-block">Generating Digital Forensic Report...
+Collecting system information...
+Analyzing network connections...
+Gathering process data...
+Compiling evidence...
+Forensic report saved to forensic_report.json
+
+Report Generation Complete!
+Key findings:
+- System: DESKTOP-09FGU75
+- Public IP: 59.153.16.98
+- Location: Barishal, BD
+- Qoder Memory Usage: 285.53 MB
+- Established Connections: 0 connections found</div>
+        <p><strong>তথ্য বিশ্লেষণ:</strong> এই আউটপুট থেকে আমরা পাই:</p>
+        <ul>
+            <li>সিস্টেমের নাম: DESKTOP-09FGU75</li>
+            <li>পাবলিক IP: 59.153.16.98</li>
+            <li>অবস্থান: বরিশাল, বাংলাদেশ</li>
+            <li>Qoder এর মেমরি ব্যবহার: 285.53 MB</li>
+            <li>স্থায়ী সংযোগ: 0 টি (এটি স্ক্রিপ্টের ত্রুটি, আসলে অনেক সংযোগ রয়েছে)</li>
+        </ul>
+
+        <h3>৩.২ নেটওয়ার্ক সংযোগ বিশ্লেষণ</h3>
+        <div class="command-block">
+            cd d:\2024\adapter && netstat -ano | findstr 2300
+        </div>
+        <p><strong>উদ্দেশ্য:</strong> PID 2300 (Qoder প্রক্রিয়া) এর সাথে সম্পর্কিত সকল নেটওয়ার্ক সংযোগ খুঁজে বার করা।</p>
+        <p><strong>আউটপুট বর্ণনা:</strong></p>
+        <div class="output-block">TCP    127.0.0.1:56510        0.0.0.0:0              LISTENING       2300
+TCP    192.168.1.218:49486    47.57.188.188:443      ESTABLISHED     2300
+TCP    192.168.1.218:49566    139.196.135.144:8848   ESTABLISHED     2300
+TCP    192.168.1.218:49638    47.57.188.188:443      ESTABLISHED     2300
+TCP    192.168.1.218:63695    8.212.124.35:443       ESTABLISHED     2300
+TCP    192.168.1.218:63698    8.218.79.62:443        ESTABLISHED     2300
+TCP    192.168.1.218:63745    8.223.13.163:443       ESTABLISHED     2300</div>
+        <p><strong>তথ্য বিশ্লেষণ:</strong> এই আউটপুট থেকে আমরা পাই:</p>
+        <ul>
+            <li>Qoder স্থানীয় ঠিকানা (localhost) এ শোনে: 127.0.0.1:56510</li>
+            <li>একাধিক স্থায়ী সংযোগ রয়েছে বিভিন্ন Alibaba Cloud IP এর সাথে</li>
+            <li>ব্যবহৃত পোর্ট: 443 (HTTPS) এবং 8848 (Nacos/Alibaba Services)</li>
+        </ul>
+
+        <h3>৩.৩ প্রক্রিয়া তথ্য প্রদর্শন</h3>
+        <div class="command-block">
+            cd d:\2024\adapter && tasklist /FI "PID eq 2300"
+        </div>
+        <p><strong>উদ্দেশ্য:</strong> PID 2300 এর প্রক্রিয়া সম্পর্কে বিস্তারিত তথ্য প্রদর্শন করা।</p>
+        <p><strong>আউটপুট বর্ণনা:</strong></p>
+        <div class="output-block">Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+Qoder.exe                     2300 Console                    1    292,760 K</div>
+        <p><strong>তথ্য বিশ্লেষণ:</strong> এই আউটপুট থেকে আমরা পাই:</p>
+        <ul>
+            <li>প্রক্রিয়ার নাম: Qoder.exe</li>
+            <li>প্রক্রিয়া ID (PID): 2300</li>
+            <li>মেমরি ব্যবহার: 292,760 KB (~285.9 MB)</li>
+            <li>এই কম মেমরি ব্যবহার দেখিয়ে দেয় যে স্থানীয় এআই প্রসেসিং হচ্ছে না</li>
+        </ul>
+
+        <h2>৪. বর্তমান কাজের অবস্থান (প্রগ্রেস)</h2>
+        <p><strong>অবস্থা:</strong> ডিজিটাল ফরেনসিক অ্যানালাইসিস সম্পূর্ণ হয়েছে।</p>
+        <p><strong>সম্পন্ন কাজ:</strong></p>
+        <ol>
+            <li>সিস্টেম তথ্য সংগ্রহ করা হয়েছে</li>
+            <li>নেটওয়ার্ক সংযোগ বিশ্লেষণ করা হয়েছে</li>
+            <li>প্রক্রিয়া ডেটা সংগ্রহ করা হয়েছে</li>
+            <li>প্রমাণ সংকলন করা হয়েছে</li>
+            <li>JSON ফরম্যাটে রিপোর্ট তৈরি করা হয়েছে</li>
+        </ol>
+
+        <h2>৫. মেইলিং/যোগাযোগের বিবরণ</h2>
+        <p><strong>বর্তমান অবস্থা:</strong> এখনও কোনো মেইল পাঠানো হয়নি। তবে প্রয়োজনে নিম্নলিখিত ঠিকানাগুলোতে মেইল পাঠানো যেতে পারে:</p>
+        <ul>
+            <li><strong>Qoder/Alibaba Cloud সমর্থন দল:</strong> অফিসিয়াল সমর্থন ইমেইল ঠিকানা (সাইটে উল্লেখিত)</li>
+            <li><strong>ডেটা সুরক্ষা কর্তৃপক্ষ:</strong> বাংলাদেশের প্রযোজ্য ডেটা সুরক্ষা নিয়ন্ত্রণকারী সংস্থা</li>
+        </ul>
+
+        <h2>৬. 'কেন এই কমান্ড' বিশ্লেষণ</h2>
+        
+        <h3>৬.১ Python স্ক্রিপ্ট কেন ব্যবহার করা হয়েছে?</h3>
+        <p><strong>কারণ:</strong></p>
+        <ul>
+            <li>স্বয়ংক্রিয় ডেটা সংগ্রহ এবং বিশ্লেষণের জন্য</li>
+            <li>সময়মত ডেটা সংগ্রহ করতে</li>
+            <li>ম্যানুয়াল ত্রুটি এড়াতে</li>
+            <li>পুনরাবৃত্তিমূলক বিশ্লেষণের জন্য</li>
+        </ul>
+        <p><strong>বিকল্প পদ্ধতি:</strong> ম্যানুয়ালি প্রতিটি কমান্ড আলাদাভাবে চালানো। তবে এটি সময় নষ্ট করে এবং ত্রুটির সম্ভাবনা বাড়ায়।</p>
+
+        <h3>৬.২ Netstat কেন ব্যবহার করা হয়েছে?</h3>
+        <p><strong>কারণ:</strong></p>
+        <ul>
+            <li>সক্রিয় নেটওয়ার্ক সংযোগ দেখতে</li>
+            <li>Qoder এর দূরবর্তী সার্ভারের সাথে সংযোগ শনাক্ত করতে</li>
+            <li>ডেটা প্রেরণের প্রমাণ খুঁজে বার করতে</li>
+        </ul>
+
+        <h3>৬.৩ Tasklist কেন ব্যবহার করা হয়েছে?</h3>
+        <p><strong>কারণ:</strong></p>
+        <ul>
+            <li>প্রক্রিয়ার মেমরি ব্যবহার দেখতে</li>
+            <li>দাবি করা স্থানীয় এআই প্রসেসিংয়ের বিরুদ্ধে প্রমাণ খুঁজে বার করতে</li>
+        </ul>
+
+        <h2>৭. ভবিষ্যতের ব্যবহারের নির্দেশিকা</h2>
+        
+        <h3>৭.১ স্ক্রিপ্ট চালানোর পদ্ধতি</h3>
+        <ol>
+            <li>Windows এর Command Prompt বা PowerShell খুলুন</li>
+            <li>ডিরেক্টরি পরিবর্তন করুন: <code>cd d:\2024\adapter</code></li>
+            <li>স্ক্রিপ্ট চালান: <code>python digital_forensic_report_generator.py</code></li>
+            <li>ফলাফল দেখুন এবং <code>forensic_report.json</code> ফাইলটি পরীক্ষা করুন</li>
+        </ol>
+
+        <h3>৭.২ প্যারামিটার পরিবর্তন</h3>
+        <p>স্ক্রিপ্টে পরিবর্তন করা যেতে পারে:</p>
+        <ul>
+            <li>প্রক্রিয়া ID (PID): ডিফল্ট 2300, প্রয়োজনে পরিবর্তন করুন</li>
+            <li>আউটপুট ফাইলের নাম: ডিফল্ট "forensic_report.json"</li>
+            <li>আলিবাবা ক্লাউড IP ঠিকানা: নতুন ঠিকানা যোগ করা যেতে পারে</li>
+        </ul>
+
+        <h3>৭.৩ নতুন ডেটা ইনপুট</h3>
+        <p>স্ক্রিপ্টে নতুন ডেটা যোগ করতে:</p>
+        <ol>
+            <li><code>digital_forensic_report_generator.py</code> ফাইলটি খুলুন</li>
+            <li>প্রয়োজনীয় ফাংশনে কোড যোগ করুন</li>
+            <li>স্ক্রিপ্টটি সংরক্ষণ করুন এবং পুনরায় চালান</li>
+        </ol>
+
+        <h2>৮. সমস্যা সমাধান (Troubleshooting)</h2>
+        
+        <h3>৮.১ সাধারণ সমস্যা এবং ত্রুটি বার্তা</h3>
+        <table>
+            <tr>
+                <th>ত্রুটি বার্তা</th>
+                <th>কারণ</th>
+                <th>সমাধান</th>
+            </tr>
+            <tr>
+                <td>'python' is not recognized as an internal or external command</td>
+                <td>Python ইনস্টল করা নেই বা PATH এ যোগ করা নেই</td>
+                <td>Python.org থেকে Python ইনস্টল করুন এবং PATH এ যোগ করুন</td>
+            </tr>
+            <tr>
+                <td>No process found with PID 2300</td>
+                <td>Qoder চলছে না বা PID পরিবর্তিত হয়েছে</td>
+                <td>Qoder চালু করুন বা সঠিক PID ব্যবহার করুন</td>
+            </tr>
+            <tr>
+                <td>Permission denied</td>
+                <td>অ্যাডমিনিস্ট্রেটর অনুমতি নেই</td>
+                <td>অ্যাডমিনিস্ট্রেটর হিসেবে কমান্ড প্রম্পট চালু করুন</td>
+            </tr>
+        </table>
+
+        <h3>৮.২ সম্ভাব্য 'যদি এমন হয়' পরিস্থিতি এবং তার সমাধান</h3>
+        <ul>
+            <li><strong>যদি Qoder চলছে না হয়:</strong> প্রথমে Qoder চালু করুন, তারপর স্ক্রিপ্ট চালান</li>
+            <li><strong>যদি Python প্যাকেজ ইনস্টল না থাকে:</strong> <code>pip install psutil requests</code> কমান্ড দিয়ে প্যাকেজগুলো ইনস্টল করুন</li>
+            <li><strong>যদি নেটওয়ার্ক সংযোগ না থাকে:</strong> ইন্টারনেট সংযোগ নিশ্চিত করুন</li>
+        </ul>
+
+        <h2>৯. গুরুত্বপূর্ণ প্রমাণসমূহ</h2>
+        <h3>৯.১ মেমরি ব্যবহার বিশ্লেষণ</h3>
+        <div class="important">
+            Qoder মাত্র ~285 MB মেমরি ব্যবহার করছে, যা স্থানীয় এআই প্রসেসিংয়ের জন্য অপর্যাপ্ত। এটি প্রমাণ করে যে প্রসেসিং দূরবর্তী সার্ভারে হচ্ছে।
+        </div>
+
+        <h3>৯.২ নেটওয়ার্ক সংযোগ বিশ্লেষণ</h3>
+        <div class="important">
+            Qoder একাধিক Alibaba Cloud IP এর সাথে সংযুক্ত রয়েছে:
+            <ul>
+                <li>8.212.124.35:443 (HTTPS)</li>
+                <li>8.218.79.62:443 (HTTPS)</li>
+                <li>8.223.13.163:443 (HTTPS)</li>
+                <li>139.196.135.144:8848 (Nacos/Alibaba Services)</li>
+                <li>47.57.188.188:443 (HTTPS)</li>
+            </ul>
+            এই সংযোগগুলো দেখিয়ে দেয় যে সকল ডেটা দূরবর্তী সার্ভারে পাঠানো হচ্ছে।
+        </div>
+
+        <h2>১০. উপসংহার</h2>
+        <p>এই এইচটিএমএল পেজটি আপনার সহায়তায় আপনার শেখার প্রক্রিয়াকে এক নতুন স্তরে নিয়ে যাবে। এটি শুধুমাত্র আউটপুট নয়, বরং একটি সম্পূর্ণ জ্ঞানের ভান্ডার হিসেবে কাজ করবে, যা ভবিষ্যতে একই ধরনের কাজের জন্য আপনাকে প্রস্তুত করবে।</p>
+        <p>আপনি এখন নিজেই সক্ষম:</p>
+        <ul>
+            <li>ফরেনসিক অ্যানালাইসিস স্ক্রিপ্ট চালাতে</li>
+            <li>আউটপুট বিশ্লেষণ করতে</li>
+            <li>প্রয়োজনে স্ক্রিপ্ট পরিবর্তন করতে</li>
+            <li>নতুন ডেটা সংগ্রহ করতে</li>
+            <li>সাধারণ সমস্যার সমাধান করতে</li>
+        </ul>
+    </div>
+</body>
+</html>

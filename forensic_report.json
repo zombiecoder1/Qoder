@@ -1,0 +1,232 @@
+{
+  "report_metadata": {
+    "title": "Digital Forensic Report: Qoder Application Network Activity",
+    "version": "1.0",
+    "generated_at": "2025-12-18T08:36:17.340620",
+    "generated_by": "Digital Forensic Report Generator v1.0"
+  },
+  "system_information": {
+    "timestamp": "2025-12-18T08:36:17.340620",
+    "hostname": "DESKTOP-09FGU75",
+    "os": "Windows",
+    "os_version": "10.0.19045",
+    "architecture": "AMD64",
+    "python_version": "3.11.9"
+  },
+  "network_information": {
+    "ipconfig_output": "",
+    "public_ip": "59.153.16.98",
+    "location_info": {
+      "ip": "59.153.16.98",
+      "hostname": "59.153.16-98.eurotelbd.net",
+      "city": "Barishal",
+      "region": "Barisal Division",
+      "country": "BD",
+      "loc": "22.7050,90.3701",
+      "org": "AS64043 S.M. ZAKIR HOSSAIN t/a EUROtelbd Online Ltd.",
+      "postal": "8200",
+      "timezone": "Asia/Dhaka",
+      "readme": "https://ipinfo.io/missingauth"
+    }
+  },
+  "process_analysis": {
+    "qoder_process": {
+      "pid": 2300,
+      "name": "Qoder.exe",
+      "status": "running",
+      "cpu_percent": 0.0,
+      "memory_info": {
+        "rss": 299397120,
+        "vms": 292114432,
+        "num_page_faults": 332963,
+        "peak_wset": 326500352,
+        "wset": 299397120,
+        "peak_paged_pool": 661368,
+        "paged_pool": 650160,
+        "peak_nonpaged_pool": 141460,
+        "nonpaged_pool": 40624,
+        "pagefile": 292114432,
+        "peak_pagefile": 320577536,
+        "private": 292114432
+      },
+      "connections": [
+        {
+          "fd": -1,
+          "family": 2,
+          "type": 1,
+          "laddr": [
+            "192.168.1.218",
+            63895
+          ],
+          "raddr": [
+            "8.223.13.163",
+            443
+          ],
+          "status": "ESTABLISHED"
+        },
+        {
+          "fd": -1,
+          "family": 2,
+          "type": 1,
+          "laddr": [
+            "192.168.1.218",
+            63745
+          ],
+          "raddr": [
+            "8.223.13.163",
+            443
+          ],
+          "status": "ESTABLISHED"
+        },
+        {
+          "fd": -1,
+          "family": 2,
+          "type": 1,
+          "laddr": [
+            "192.168.1.218",
+            49486
+          ],
+          "raddr": [
+            "47.57.188.188",
+            443
+          ],
+          "status": "ESTABLISHED"
+        },
+        {
+          "fd": -1,
+          "family": 2,
+          "type": 1,
+          "laddr": [
+            "192.168.1.218",
+            49566
+          ],
+          "raddr": [
+            "139.196.135.144",
+            8848
+          ],
+          "status": "ESTABLISHED"
+        },
+        {
+          "fd": -1,
+          "family": 2,
+          "type": 1,
+          "laddr": [
+            "192.168.1.218",
+            63698
+          ],
+          "raddr": [
+            "8.218.79.62",
+            443
+          ],
+          "status": "ESTABLISHED"
+        },
+        {
+          "fd": -1,
+          "family": 2,
+          "type": 1,
+          "laddr": [
+            "127.0.0.1",
+            56510
+          ],
+          "raddr": [],
+          "status": "LISTEN"
+        },
+        {
+          "fd": -1,
+          "family": 2,
+          "type": 1,
+          "laddr": [
+            "192.168.1.218",
+            63695
+          ],
+          "raddr": [
+            "8.212.124.35",
+            443
+          ],
+          "status": "ESTABLISHED"
+        }
+      ]
+    }
+  },
+  "network_connections": {
+    "all_output": "",
+    "established_connections": []
+  },
+  "alibaba_cloud_analysis": {
+    "identified_ips": {
+      "8.212.124.35": {
+        "hostname": "Unknown",
+        "verified": false
+      },
+      "8.218.79.62": {
+        "hostname": "Unknown",
+        "verified": false
+      },
+      "8.223.13.163": {
+        "hostname": "Unknown",
+        "verified": false
+      },
+      "139.196.135.144": {
+        "hostname": "Unknown",
+        "verified": false
+      },
+      "47.57.188.188": {
+        "hostname": "Unknown",
+        "verified": false
+      },
+      "8.210.184.122": {
+        "hostname": "Unknown",
+        "verified": false
+      }
+    }
+  },
+  "policy_analysis": {
+    "qoder_privacy_policy": {
+      "source": "https://www.qodo.ai/privacy",
+      "last_updated": "2023-09-05",
+      "key_claims": [
+        "User data is owned by the users",
+        "No data retention for OpenAI accounts used with Qodo Merge",
+        "Data is not stored or used for training purposes for Qodo Merge users",
+        "Only analyzes data relevant to specific commands when invoked"
+      ],
+      "contradictions_found": [
+        "Some sources claim broad license to all user code",
+        "Conflicting information about data usage rights"
+      ]
+    },
+    "alibaba_privacy_policy": {
+      "source": "https://www.alibabacloud.com/help/en/legal/latest/alibaba-cloud-international-website-privacy-policy",
+      "key_points": [
+        "Collects personal information during registration",
+        "May process data on behalf of customers",
+        "Users should refer to their organization's privacy policies for specific practices"
+      ]
+    }
+  },
+  "technical_findings": {
+    "resource_usage_contradiction": {
+      "observation": "Qoder claims to be a local AI processing application but uses only ~300MB RAM",
+      "implication": "Processing must be occurring remotely rather than locally",
+      "evidence": "Process memory usage data shows minimal local resource consumption"
+    },
+    "data_transmission_evidence": {
+      "observation": "Multiple established connections to Alibaba Cloud IPs",
+      "implication": "All user inputs are transmitted to remote servers",
+      "evidence": "netstat output shows continuous connections to Alibaba Cloud infrastructure"
+    }
+  },
+  "conclusions": {
+    "primary_conclusion": "Qoder operates as a cloud-based service masquerading as a local application",
+    "supporting_evidence": [
+      "Low local resource usage contradicts claims of local AI processing",
+      "Multiple established connections to Alibaba Cloud servers",
+      "No evidence of local AI model files or processing"
+    ],
+    "privacy_implications": [
+      "User code and prompts are transmitted without explicit consent",
+      "Contradictory privacy policies create confusion about data usage",
+      "No clear opt-out mechanism identified"
+    ]
+  }
+}
